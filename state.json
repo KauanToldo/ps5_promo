@@ -7,6 +7,10 @@
   "amazon|Amazon|https://www.amazon.com.br/dp/B0HTS6N9FX": {
    "total": 2997.0,
    "ts": "2026-12-04T10:09:07+0000"
+  },
+  "amazon|Amazon|https://www.amazon.com.br/dp/B0HTX526R5": {
+   "total": 3597.0,
+   "ts": "2026-12-04T19:22:58+0000"
   }
  },
  "history": [
@@ -195,6 +199,12 @@
    "total": 2997.0,
    "store": "Amazon",
    "url": "https://www.amazon.com.br/dp/B0HTS6N9FX"
+  },
+  {
+   "ts": "2026-12-04T19:22:58+0000",
+   "total": 3597.0,
+   "store": "Amazon",
+   "url": "https://www.amazon.com.br/dp/B0HTX526R5"
   }
  ],
  "failures": {
