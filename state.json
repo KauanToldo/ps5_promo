@@ -289,6 +289,12 @@
    "total": 4197.0,
    "store": "Amazon",
    "url": "https://www.amazon.com.br/dp/B0HVDZQD9N"
+  },
+  {
+   "ts": "2026-12-11T04:14:36+0000",
+   "total": 4461.03,
+   "store": "KaBuM!",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k"
   }
  ],
  "failures": {
