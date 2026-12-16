@@ -341,12 +341,18 @@
    "total": 3299.0,
    "store": "Amazon",
    "url": "https://www.amazon.com.br/dp/B0HWB653B2"
+  },
+  {
+   "ts": "2026-12-16T13:25:31+0000",
+   "total": 3299.0,
+   "store": "Amazon",
+   "url": "https://www.amazon.com.br/dp/B0HWB653B2"
   }
  ],
  "failures": {
   "terabyte": {
    "since": "2026-12-13T03:10:37+0000",
-   "warned": false
+   "warned": true
   }
  },
  "last_heartbeat": "2026-12-14T08:10:07+0000"
