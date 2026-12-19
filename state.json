@@ -445,6 +445,12 @@
    "total": 2997.0,
    "store": "Amazon",
    "url": "https://www.amazon.com.br/dp/B0HWXN13BR"
+  },
+  {
+   "ts": "2026-12-19T23:19:35+0000",
+   "total": 2997.0,
+   "store": "Amazon",
+   "url": "https://www.amazon.com.br/dp/B0HWY8DCSY"
   }
  ],
  "failures": {
