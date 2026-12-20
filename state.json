@@ -457,6 +457,12 @@
    "total": 2997.0,
    "store": "Amazon",
    "url": "https://www.amazon.com.br/dp/B0HWY8DCSY"
+  },
+  {
+   "ts": "2026-12-20T08:38:19+0000",
+   "total": 4599.0,
+   "store": "KaBuM!",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k"
   }
  ],
  "failures": {
