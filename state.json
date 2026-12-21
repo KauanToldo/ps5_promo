@@ -487,6 +487,12 @@
    "total": 4599.0,
    "store": "KaBuM!",
    "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k"
+  },
+  {
+   "ts": "2026-12-21T08:33:24+0000",
+   "total": 4599.0,
+   "store": "KaBuM!",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k"
   }
  ],
  "failures": {
@@ -495,5 +501,5 @@
    "warned": false
   }
  },
- "last_heartbeat": "2026-12-14T08:10:07+0000"
+ "last_heartbeat": "2026-12-21T08:33:24+0000"
 }
