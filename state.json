@@ -625,13 +625,14 @@
    "total": 4699.0,
    "store": "Amazon",
    "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k"
+  },
+  {
+   "ts": "2026-12-27T02:46:14+0000",
+   "total": 4599.0,
+   "store": "Amazon",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k"
   }
  ],
- "failures": {
-  "terabyte": {
-   "since": "2026-12-25T01:36:07+0000",
-   "warned": false
-  }
- },
+ "failures": {},
  "last_heartbeat": "2026-12-21T08:33:24+0000"
 }
