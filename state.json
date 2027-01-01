@@ -23,6 +23,10 @@
   "amazon|Amazon|https://www.amazon.com.br/dp/B0HWXN13BR": {
    "total": 2997.0,
    "ts": "2026-12-19T16:40:47+0000"
+  },
+  "amazon|Amazon|https://www.amazon.com.br/dp/B0HYPG31DW": {
+   "total": 3597.0,
+   "ts": "2027-01-01T20:17:52+0000"
   }
  },
  "history": [
@@ -745,6 +749,12 @@
    "total": 4599.0,
    "store": "KaBuM!",
    "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k"
+  },
+  {
+   "ts": "2027-01-01T20:17:52+0000",
+   "total": 3597.0,
+   "store": "Amazon",
+   "url": "https://www.amazon.com.br/dp/B0HYPG31DW"
   }
  ],
  "failures": {
